@@ -1,4 +1,4 @@
-# RL_DPO_project — Direct Preference Optimization (DPO)
+# RL_DPO_project_ATSI — Direct Preference Optimization (DPO)
 
 Étude et implémentation de l'article "Direct Preference Optimization: Your Language Model is Secretly a Reward Model" (Rafailov et al., NeurIPS 2023) dans le cadre du cours **Statistical Learning and Reinforcement Learning** (CentraleSupélec).
 
@@ -16,6 +16,6 @@
 ## Installation
 ```bash
 git clone https://github.com/Abdel92rss/RL_DPO_project_ATSI.git
-cd RL_DPO_project
+cd RL_DPO_project_ATSI
 pip install -r requirements.txt
 ```
