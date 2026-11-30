@@ -15,7 +15,7 @@
 
 ## Installation
 ```bash
-git clone [https://github.com/Abdel92rss/RL_DPO_project.git](https://github.com/Abdel92rss/RL_DPO_project.git)
+git clone https://github.com/Abdel92rss/RL_DPO_project_ATSI.git
 cd RL_DPO_project
 pip install -r requirements.txt
 ```
